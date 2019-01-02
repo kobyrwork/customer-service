@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "src/app.ts",
   "scripts": {
-    "start": "NODE_PATH=src ts-node src/app.ts",
-    "start:dev": "NODE_PATH=src nodemon",
+    "start": "node init && NODE_PATH=src ts-node src/app.ts",
+    "start:dev": "node init && NODE_PATH=src nodemon",
     "db:create-migration": "knex --knexfile src/infrastructure/db/knexfile.ts migrate:make",
     "db:migrate": "knex --knexfile src/infrastructure/db/knexfile.ts migrate:latest",
     "db:migrate-undo": "knex --knexfile src/infrastructure/db/knexfile.ts migrate:rollback",
